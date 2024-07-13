@@ -12,3 +12,6 @@ Estimating epidemic parameters for a deterministic frequency-dependent compartme
 * Grid search with cross-validation.
 
 Each of the five approaches or methodologies has an associated page in the wiki.
+
+### Parameter estimation in general
+* https://sphweb.bumc.bu.edu/otlt/mph-modules/bs/bs704_confidence_intervals/BS704_Confidence_Intervals2.html
